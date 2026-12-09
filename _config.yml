@@ -1,6 +1,6 @@
-theme: modernist
+remote_theme: pages-themes/modernist@v0.2.0
 # Update these with your own project title and name:
-title: "My Term Project"
+title: "My Personal Digital Archaeology Project"
 description: "An exploration and analysis of the architecture of Carleton University campus"
 author: "Owen Turtle"
 
@@ -11,6 +11,7 @@ author: "Owen Turtle"
 plugins:
   - jekyll-seo-tag
   - jekyll-relative-links
+  - jekyll-remote-theme
 
 # Req 6: Practice exercises in `_exercises/` are combined onto `exercises.md`
 collections:
