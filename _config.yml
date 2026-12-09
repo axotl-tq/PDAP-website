@@ -1,7 +1,8 @@
+theme: modernist
 # Update these with your own project title and name:
 title: "My Term Project"
-description: "Research question, data collection, transformation, and findings."
-author: "Your Name"
+description: "An exploration and analysis of the architecture of Carleton University campus"
+author: "Owen Turtle"
 
 # NOTE: `url` and `baseurl` are intentionally omitted!
 # GitHub Pages' built-in `jekyll-github-metadata` plugin automatically sets both
