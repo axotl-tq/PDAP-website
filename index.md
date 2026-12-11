@@ -10,7 +10,9 @@ title: "Communicating Findings"
 
 ## 1. Research Question
 
-State your question of interest clearly here. Why does it matter, and what scope did you set?
+I have noticed that the architecture of the various buildings that make up the Carleton University campus is not uniform; some buildings look to have similar external architecture while others do not, and in some places, the internal architecture of one part of a building differs significantly from that of another part of the same building. This is largely due to different buildings being constructed at different points in time, and some buildings undergoing renovations, but I am particularly interested in what time periods the buildings were built/renovated and how they relate to their architecture. In concept, this is not too dissimilar to how Classical Greek structures are dated using their architectural style (Doric, Ionic, Corinthian).
+
+As such, my question of interest was this: "In in a similar vein to classical Greek architecture, is it possible to categorize the architecture of Carleton University's buildings into distinct architectural periods?"
 
 </section>
 
