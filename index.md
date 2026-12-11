@@ -74,7 +74,9 @@ You might also wish to create a table summarizing your findings; the table below
 
 [Figure C: Histogram plot of campus buildings; *x*-axis indicates year of finished construction, *y*-axis indicates number of buildings of a particular style.]({{ '/assets/images/Hist_Constructed_and_Style.png' | relative_url }})
 
-[Figure D: Histogram plot of campus buildings; *x*-axis indicates year of last work done (i.e. construction or renovation), *y*-axis indicates number of buildings of a particular style.]({{ '/assets/images/my-chart.png' | relative_url }})
+[Figure D: Histogram plot of campus buildings; *x*-axis indicates year of last work done (i.e. construction or renovation), *y*-axis indicates number of buildings of a particular style.]({{ '/assets/images/Hist_Worked_and_Style.png' | relative_url }})
+
+[File: Full PDF of analysis in regards to architectural styles.]({{ '/assets/images/ArchitectureStyleAnalysis.pdf' | relative_url }})
 
 <!-- To add a chart uploaded to assets/images/, uncomment and update the filename:
 ![Chart description]({{ '/assets/images/my-chart.png' | relative_url }})
