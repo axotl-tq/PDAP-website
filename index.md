@@ -14,6 +14,8 @@ I have noticed that the architecture of the various buildings that make up the C
 
 As such, my question of interest was this: "In in a similar vein to classical Greek architecture, is it possible to categorize the architecture of Carleton University's buildings into distinct architectural periods?"
 
+I originally had the idea of evaluating both the external *and* internal architecture of buildings around Carleton campus, as well as practicing some material archaeology by identifying the specific materials used in the construction of said buildings. As time went on, however, I decided to reel back this scope creep and focus on external architecture (and also ditch the material archaeology idea, since for that I would likely need documents that would not be accessible to an undergrad such as myself).
+
 </section>
 
 <section id="strategy" class="section-block" markdown="1">
