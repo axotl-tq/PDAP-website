@@ -68,6 +68,14 @@ You might also wish to create a table summarizing your findings; the table below
   </tbody>
 </table>
 
+[Figure A: Descriptives of 37 campus buildings with regards to purpose.]({{ '/assets/images/DescriptivesPurpose.PNG' | relative_url }})
+
+[Figure B: Descriptives of 37 campus buildings with regards to architectural style.]({{ '/assets/images/DescriptivesStyle.PNG' | relative_url }})
+
+[Figure C: Histogram plot of campus buildings; *x*-axis indicates year of finished construction, *y*-axis indicates number of buildings of a particular style.]({{ '/assets/images/Hist_Constructed_and_Style.png' | relative_url }})
+
+[Figure D: Histogram plot of campus buildings; *x*-axis indicates year of last work done (i.e. construction or renovation), *y*-axis indicates number of buildings of a particular style.]({{ '/assets/images/my-chart.png' | relative_url }})
+
 <!-- To add a chart uploaded to assets/images/, uncomment and update the filename:
 ![Chart description]({{ '/assets/images/my-chart.png' | relative_url }})
 -->
