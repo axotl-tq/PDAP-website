@@ -36,6 +36,9 @@ Explain how you designed and built your collection strategy/tool (stored in [`to
 
 Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) and how your transformation workflow ([`scripts/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/scripts)) produced [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
 
+This is the raw data that I've collected:
+
+
 </section>
 
 <section id="findings" class="section-block" markdown="1">
@@ -49,7 +52,7 @@ You might also wish to create a table summarizing your findings; the table below
 <table>
   <thead>
     <tr>
-      <th>Category</th>
+      <th>Current Style</th>
       <th>Count</th>
       <th>Key Observation</th>
     </tr>
@@ -57,7 +60,7 @@ You might also wish to create a table summarizing your findings; the table below
   <tbody>
     {% for row in site.data.findings_summary %}
     <tr>
-      <td>{{ row.category }}</td>
+      <td>{{ row.style }}</td>
       <td>{{ row.count }}</td>
       <td>{{ row.observation }}</td>
     </tr>
