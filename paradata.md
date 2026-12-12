@@ -50,5 +50,5 @@ This document records the decisions, obstacles, and consequences across every st
   - Having to wait for the Github Pages deployment to complete after a commit was kind of tedious (and kind of still is).
   - I was extremely anxious on whether or not I was uploading everything relevant to both this website's repository and my dedicated PDAP repository.
 * **Implications:** How presentation choices steer reader takeaways (and potential oversimplifications).
-  - My inclusion of the two histograms was very intentional, as to me at least, they are very clearly show 
+  - My inclusion of the two histograms was very intentional, as to me at least, they are very clearly show patterns in the architectural history of Carleton campus, i.e. the early dominance of modernism and brutalism transitioning to the International Style, then finally to postmodernism, and most recent construction/renovation works being done in the style of postmodernism.
 
