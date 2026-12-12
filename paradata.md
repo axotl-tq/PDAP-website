@@ -24,7 +24,7 @@ This document records the decisions, obstacles, and consequences across every st
   - Years of buildings finishing construction and/or renovation can be used to date buildings and are generally easier to come by than exact dates.
   - Used photos found online as references for architectural styles when a building's style wasn't explicitly mentioned anywhere I could look.
   - Microsoft Excel was used to record the data into several sheets.
-  - Jamovi (which I had originally used for statistics in psychology courses) was used to perform analysis on the data
+  - Jamovi (which I had originally used for statistics in psychology courses) was used to perform analysis on the data.
 * **Issues encountered:** Rate limits, UI changes, schema mismatches, ethical/privacy constraints.
   - Uploading photos I took myself to my PDAP repository was a very tedious process.
   - Considered using aerial photos sourced from the National Air Photo Library (courtesy of [EODMS](https://www.eodms-sgdot.nrcan-rncan.gc.ca/index-en.html)), but the newest date I could find photos for was November 4th, 1968.
