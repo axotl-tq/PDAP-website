@@ -27,6 +27,7 @@ This document records the decisions, obstacles, and consequences across every st
   - Jamovi (which I had originally used for statistics in psychology courses) was used to perform analysis on the data
 * **Issues encountered:** Rate limits, UI changes, schema mismatches, ethical/privacy constraints.
   - Uploading photos I took myself to my PDAP repository was a very tedious process.
+  - Considered using aerial photos sourced from the National Air Photo Library (courtesy of [EODMS](https://www.eodms-sgdot.nrcan-rncan.gc.ca/index-en.html)), but the newest date I could find photos for was November 4th, 1968.
   - Tried creating several binomial networks involving buildings and associated data (i.e. year constructed, architectural style), but none in particular demonstrated clear trends in the data.
 * **Implications:** What biases or blind spots the tool introduces into the dataset.
   - Jamovi is a statistical analysis software, and thus deals primarily with numerical data; I am unsure how one would make Jamovi able to draw comparisons and/or correlations between two sets of nominal data.
