@@ -1,6 +1,6 @@
 ---
 title: "Practice-Based Exercises"
-permalink: /exercises/
+permalink: /_exercises/
 ---
 
 # Practice-Based Skill-Building Exercises
