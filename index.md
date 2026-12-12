@@ -94,8 +94,8 @@ With that analysis, I present...
 ### The Architectural Periods of Carleton University
 
 1. **Modernist-Brutalist Period** (1958–1972): Carleton campus rapidly expanded with new buildings during this time; most buildings built during this period are evocative of modernism (peaking around 1963) and later brutalism (peaking around 1967). Examples: Mackenzie Building, Pigiarvik.
-2. **International Style Period** (1972–1995): Construction projects on campus have since slowed down; most buildings built and renovated during this period were done so in the International Style. Examples: Dunton Tower, Minto CASE.
-3. **Postmodern Period** (1995–Present): Construction, expansion and renovation projects on campus during this period are defined by postmodernism; a couple of older buildings, like Teraanga Commons, were renovated in this style. Examples: Nicol Building, Rideau House.
+2. **International Style Period** (1972–1990): Construction projects on campus have since slowed down; most buildings built and renovated during this period were done so in the International Style. Examples: Dunton Tower, Minto CASE.
+3. **Postmodern Period** (1991–Present): Construction, expansion and renovation projects on campus during this period are defined by postmodernism; a couple of older buildings, like Teraanga Commons, were renovated in this style. Examples: Nicol Building, Rideau House.
 
 </section>
 
